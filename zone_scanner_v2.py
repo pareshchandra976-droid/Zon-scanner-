@@ -445,3 +445,8 @@ def grade(s):
 def checklist(z, conf, trend_ok, market_ok, rr, curve_ok):
     def ok(b, t):
         return ("✔" if b else "✘") + t
+     if __name__ == "__main__":
+    if _in_streamlit():
+        run_ui()
+    else:
+        cli()
